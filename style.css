@@ -22,3 +22,32 @@
 footer{display:flex;flex-direction:column;align-items:center;gap:8px;padding:35px 20px;border-top:1px solid var(--line);text-align:center;color:var(--muted)}.footer-brand{font-weight:900;letter-spacing:.18em;color:var(--gold2)}footer small{font-size:10px}
 @media(max-width:800px){.site-header{gap:12px}.site-header nav{display:none;position:absolute;top:76px;left:0;right:0;padding:20px 24px;background:#111;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.site-header nav.open{display:flex}.menu-toggle{display:block;margin-left:auto}.header-order{padding:10px 12px;font-size:11px}.hero{grid-template-columns:1fr;min-height:auto;padding:75px 8vw 55px}.hero-mark{min-height:180px;margin-top:25px}.hero-mark img{width:190px;max-height:190px}.product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.about-section{grid-template-columns:1fr;gap:30px}.about-logo{min-height:190px}.about-logo img{width:140px}}
 @media(max-width:520px){.brand{min-width:0}.brand img{width:38px;height:38px}.brand strong{font-size:14px}.brand small{font-size:8px}.header-order{display:none}.hero h1{font-size:44px}.shop-section,.faq-section{padding:65px 18px}.section-heading{align-items:start;flex-direction:column}.shop-tools{align-items:stretch}.filters{overflow-x:auto;flex-wrap:nowrap;padding-bottom:5px}.filter{white-space:nowrap}.product-grid{grid-template-columns:1fr 1fr;gap:11px}.product-info{padding:12px}.product-info h3{font-size:16px}.product-info p{font-size:11px}.product-order{font-size:11px}.intro-strip{gap:12px;font-size:8px}.contact-details{flex-direction:column;gap:8px}}
+/* Marketplace catalogue and WhatsApp enquiry bag */
+.product-image{position:relative}
+.product-image img{width:100%;height:100%;object-fit:cover}
+.product-tag{position:absolute;left:10px;top:10px;padding:5px 8px;background:rgba(12,12,12,.82);color:#f2d69c;font-size:9px;letter-spacing:.12em}
+.product-actions{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.add-to-bag{border:1px solid rgba(215,173,99,.55);background:transparent;color:#f2d69c;padding:7px 9px;font-size:10px;cursor:pointer}
+.add-to-bag:hover{background:#d7ad63;color:#17120b}
+.bag-open-button{border:0;cursor:pointer}
+.bag-open-button b{display:inline-grid;place-items:center;margin-left:7px;width:21px;height:21px;border-radius:50%;background:#17120b;color:#f2d69c}
+.bag-backdrop{position:fixed;inset:0;z-index:49;background:rgba(0,0,0,.65)}
+.bag-panel{position:fixed;z-index:50;right:0;top:0;bottom:0;width:min(420px,100%);padding:24px;background:#171717;border-left:1px solid rgba(255,255,255,.12);transform:translateX(105%);transition:transform .25s;display:flex;flex-direction:column;color:#f7f1e7}
+.bag-panel.open{transform:translateX(0)}
+.bag-heading{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.12);padding-bottom:15px}
+.bag-heading h2{font:500 27px Georgia,serif;margin:0}
+.bag-heading .eyebrow{font-size:9px;letter-spacing:.2em;color:#d7ad63;margin:0 0 5px}
+.close-bag{width:35px;height:35px;border:1px solid rgba(255,255,255,.15);background:transparent;color:#fff;font-size:24px;cursor:pointer}
+.bag-items{overflow:auto;flex:1}
+.bag-line{display:grid;grid-template-columns:65px 1fr;gap:12px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.bag-line img{width:65px;height:75px;object-fit:cover}
+.bag-line h3{font:500 16px Georgia,serif;margin:0 0 4px}
+.bag-line p,.bag-footer p{font-size:10px;color:#aaa397;margin:0}
+.bag-line button,.clear-bag{border:0;background:transparent;color:#f2d69c;text-decoration:underline;font-size:10px;padding:6px 0;cursor:pointer}
+.bag-empty{margin:auto;text-align:center;color:#f7f1e7}
+.bag-empty b{font:500 22px Georgia,serif}
+.bag-empty p{font-size:11px;color:#aaa397}
+.bag-footer{border-top:1px solid rgba(255,255,255,.12);padding-top:17px}
+.checkout-button{width:100%;margin-top:12px;padding:13px;border:0;cursor:pointer;font-weight:800}
+.clear-bag{display:block;margin:8px auto}
+@media(max-width:520px){.product-actions{align-items:stretch;flex-direction:column}.add-to-bag{width:100%}.bag-panel{padding:19px}}
