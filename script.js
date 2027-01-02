@@ -6,7 +6,7 @@ const products = Array.from({length:32}, (_, index) => {
     id,
     name: "Floxy Collection " + id,
     image: "assets/product-" + id + ".webp",
-    description: "Ask us about price, sizes and availability."
+    description: "Quality-led pricing from ₦20,000. Negotiable through WhatsApp."
   };
 });
 const grid = document.getElementById("productGrid");
@@ -31,9 +31,9 @@ function renderProducts() {
       </div>
       <div class="product-info">
         <h3>${product.name}</h3>
-        <p>Price on request · Enquire for details</p>
+        <p>From ₦20,000 · Negotiable on WhatsApp</p>
         <div class="product-actions">
-          <a class="product-order" href="https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hello Floxy Unisex Outfits, please share the price and availability for " + product.name + ".")}" target="_blank" rel="noopener">Enquire ↗</a>
+          <a class="product-order" href="https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hello Floxy Unisex Outfits, I am interested in " + product.name + ". Please share the quality details and your best negotiable price. I understand prices start from ₦20,000.")}" target="_blank" rel="noopener">Enquire ↗</a>
           <button class="add-to-bag" type="button" data-add="${product.id}">＋ Add to bag</button>
         </div>
       </div>
@@ -114,7 +114,7 @@ document.getElementById("clearBag").addEventListener("click", () => { bag = []; 
 document.getElementById("sendEnquiry").addEventListener("click", () => {
   if (!bag.length) return;
   const lines = bag.map(item => item.name + " (item " + item.id + ") x " + item.quantity);
-  const message = "Hello Floxy Unisex Outfits, I would like to enquire about:\n\n" + lines.join("\n") + "\n\nPlease share the current prices and availability. Thank you.";
+  const message = "Hello Floxy Unisex Outfits, I would like to enquire about:\n\n" + lines.join("\n") + "\n\nPlease share the quality details, current availability and your best negotiable price. I understand each item is priced according to its quality, with a minimum of ₦20,000. Thank you.";
   window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message), "_blank", "noopener");
 });
 document.getElementById("filters")?.addEventListener("click", event => {
